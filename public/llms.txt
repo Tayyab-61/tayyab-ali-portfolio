@@ -1,0 +1,32 @@
+# Tayyab Ali — AI Engineer and Full Stack Developer
+
+Tayyab Ali is an AI Engineer and Full Stack Developer based in Rawalpindi, Pakistan, working remotely with clients worldwide. He has 3 years of experience building AI products and web apps that ship, direct with the developer, no agency middleman.
+
+## Services
+- AI Chatbot Development (from $1,500): custom AI chatbots for business websites and products, lead capture, customer support automation.
+- RAG Development Services (from $2,500): chat with your documents, LangGraph agents, vector search with Qdrant, answers with sources.
+- AI Automation Services (from $2,500): document extraction, workflow automation, data pipelines, internal AI tools.
+- Web App and MVP Development (from $2,500): Next.js, React, Node.js, Python full stack products for startups.
+- Website Redesign Services (from £950): conversion-focused redesigns that turn visitors into enquiries.
+- Retainer support from $300/month. Payment: 50% to start, 50% on launch.
+
+## Case studies
+- DocuExtract AI: AI invoice, receipt, bank statement and payslip extraction to Excel and CSV. Live product.
+- HP Happen: Swedish exam preparation platform, in-house team project, full stack developer.
+- Sky Trade Auction: online auction platform, in-house team project, full stack developer.
+- TCP Pricing App (DevGate): K-Means weekly order and basket clustering pipeline, Python, Pandas, scikit-learn.
+
+## Stack
+React, Next.js, TypeScript, Tailwind CSS, Node.js, Express, Python, FastAPI, MongoDB, SQL, Prisma, LLM integration, RAG, LangGraph, LangChain, Qdrant, prompt engineering, Docker, Vercel.
+
+## Experience
+- DevGate, AI Engineer, May 2026 to Dec 2026.
+- TechInn360, Full Stack Developer.
+- Code Experts, MERN Developer, Remote.
+
+## Contact
+- Email: tayyab.dev61@gmail.com
+- WhatsApp: https://wa.me/923335576831
+- LinkedIn: https://linkedin.com/in/tayyabali61
+- GitHub: https://github.com/Tayyab-61
+- X: https://x.com/TayyabAliDev
